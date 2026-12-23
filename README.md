@@ -2,13 +2,13 @@
 
 **What was said · vs · what the documents showed**
 
-A searchable, self-contained archive of **267 cases** (252 verified across Tiers I–III, plus 15 Tier IV cases where the records themselves were destroyed or sealed) where an official account — from a government, agency, or corporation — was later contradicted by evidence: declassified files, court verdicts, inspector-general reports, leaked documents, whistleblower testimony, or the institution's own admission.
+A searchable, self-contained archive of **270 cases** (255 verified across Tiers I–III, plus 15 Tier IV cases where the records themselves were destroyed or sealed) where an official account — from a government, agency, or corporation — was later contradicted by evidence: declassified files, court verdicts, inspector-general reports, leaked documents, whistleblower testimony, or the institution's own admission.
 
 **Live site:** (https://silentcreator33.github.io/The-Record/)
 
 No server. No dependencies. One HTML file for the archive, plus one page per Voices file.
 
-Alongside the verified cases sits a separate shelf, **Tier V**: 23 widely held theories, set down the way the people who hold them tell them. Tier V is never counted in the verified total.
+Alongside the verified cases sits a separate shelf, **Tier V**: 24 widely held theories, set down the way the people who hold them tell them. Tier V is never counted in the verified total.
 
 ---
 
@@ -38,11 +38,13 @@ Tier V exists because the theories are part of the story whether or not they are
 
 A **Voices** page collects one commentator's claims in one place, in summary, with links to hear them from the source. The first is [Candace Owens](candace-owens.html).
 
+A **file set** gathers the documented record behind one theory. The first is [The Families](families.html): the companies the Rockefeller, Morgan, du Pont, Rothschild and Mellon families founded, bought, financed and controlled, what became of each, and what they hold today.
+
 Two things are not carried in Tier V or on a Voices page: accusations against a named private person, and claims that blame a religion or an ethnic group.
 
 ## What's inside
 
-267 verified cases and 23 Tier V claims across seven categories: **War & Intelligence · Corporate · Surveillance · Medical & Human Experiments · Civil Liberties · Nuclear · Space, Science & History** — from Tulsa (hidden 80 years) and Project Iceworm to Operation Popeye, the Church Rock uranium spill, HTLINGUAL, and DBCP. Famous cases sit beside ones almost nobody has heard of; the obscure ones are the point.
+270 verified cases and 24 Tier V claims across seven categories: **War & Intelligence · Corporate · Surveillance · Medical & Human Experiments · Civil Liberties · Nuclear · Space, Science & History** — from Tulsa (hidden 80 years) and Project Iceworm to Operation Popeye, the Church Rock uranium spill, HTLINGUAL, and DBCP. Famous cases sit beside ones almost nobody has heard of; the obscure ones are the point.
 
 Features: full-text search, filter by tier / category / decade, sort by evidence tier, longest cover-up, most recently revealed, or year.
 
