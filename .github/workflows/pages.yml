@@ -1,0 +1,31 @@
+# After any change to the archive, rebuild the plain page for every case and the sitemap,
+# so a case added to index.html gets its own page without anyone remembering to make it.
+name: Rebuild case pages
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "tools/build-pages.mjs", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: case-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/build-pages.mjs
+      - name: Commit the pages if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A file sitemap.xml
+          if git diff --cached --quiet; then echo "Nothing to update."; exit 0; fi
+          git commit -m "Rebuild case pages and sitemap"
+          git pull --rebase origin main
+          git push origin HEAD:main

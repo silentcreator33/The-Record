@@ -66,3 +66,15 @@ Found an error, or a case that clears the bar? Open an issue with the claim, wha
 ## License
 
 The compilation, entry text, and site are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — use it, share it, fork it, teach with it, with attribution. The underlying historical documents belong to everyone already.
+
+## Plain pages for search engines
+
+The archive draws its cases with a script, and every dossier link ends in `#file/…`, which search engines treat as one page. So each case in Tiers I to IV also gets a plain page of its own:
+
+- `file/<name>.html`: one page per case, with the same text and document links the dossier shows
+- `file/index.html`: a plain list of all of them
+- `sitemap.xml`: the front page, the list and every case page
+
+These are **generated**: do not edit them by hand. `tools/build-pages.mjs` writes them from the `DATA` list in `index.html`, and a GitHub Action (`.github/workflows/pages.yml`) runs it after every change to `index.html`. To run it yourself: `node tools/build-pages.mjs`.
+
+Tier V (claims) and the Voice files are left out of the pages and the sitemap on purpose.
